@@ -1,8 +1,8 @@
 {
     "6.4.25": {
-        "eb9f24c5c41932fd2082b36604575de42e5014eff3c19bf86c11b84a5f760076": "- Fixed security issues",
-        "5a72cc4a09d7300be149bafece61e9778d9f0827d2bb31fb3a5c8082dd31b6cb": "- Fixed camera switching in video calls crashing Monal on some devices",
-        "2e8644ef33204d87dd4e90627ea273dc43a0850bafb389d1fa2a8a2272134d30": "- Improved OMEMO trust handling further",
-        "7ba881ed0c4836333d8b78fa0c9ff35646732a56ba5f885afb3ec87a6b7b4165": "- Fixed several other crashes"
+        "eb9f24c5c41932fd2082b36604575de42e5014eff3c19bf86c11b84a5f760076": "- 修复了安全问题",
+        "5a72cc4a09d7300be149bafece61e9778d9f0827d2bb31fb3a5c8082dd31b6cb": "- 修复了视频通话中摄像头切换导致 Monal 在某些设备上崩溃的问题",
+        "2e8644ef33204d87dd4e90627ea273dc43a0850bafb389d1fa2a8a2272134d30": "- 进一步改进了 OMEMO 信任处理机制",
+        "7ba881ed0c4836333d8b78fa0c9ff35646732a56ba5f885afb3ec87a6b7b4165": "- 修复了其他几个崩溃问题"
     }
 }
